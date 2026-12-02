@@ -9,7 +9,7 @@ const NAV_ITEMS = [
 /** 좌측 네비 — DESIGN.md 시안 C의 pill 활성 상태(radius-full, 크림 배경 + 액센트 글자). */
 export function SideNav() {
   return (
-    <nav className="flex flex-col gap-1">
+    <nav className="flex gap-1 md:flex-col">
       {NAV_ITEMS.map((item) => (
         <NavLink
           key={item.to}

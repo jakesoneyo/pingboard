@@ -16,7 +16,7 @@ export function Layout() {
 
   return (
     <div className="min-h-screen bg-cream">
-      <div className="mx-auto flex max-w-[1040px] items-center justify-between px-6 py-4">
+      <div className="mx-auto flex max-w-[1040px] items-center justify-between gap-2 px-4 py-4 md:px-6">
         <span className="text-base font-extrabold text-accent">pingboard</span>
         <div className="flex items-center gap-3">
           <ConnectionBadge />
@@ -33,14 +33,14 @@ export function Layout() {
         </div>
       </div>
 
-      <div className="mx-auto grid max-w-[1040px] grid-cols-[200px_1fr_260px] gap-6 border-t border-border-warm px-6 py-6">
-        <div className="border-r border-border-warm pr-4">
+      <div className="mx-auto grid max-w-[1040px] grid-cols-1 gap-4 md:grid-cols-[200px_1fr_260px] md:gap-6 border-t border-border-warm px-4 py-4 md:px-6 md:py-6">
+        <div className="md:border-r md:border-border-warm md:pr-4">
           <SideNav />
         </div>
         <main className="min-w-0">
           <Outlet />
         </main>
-        <div className="border-l border-border-warm pl-4">
+        <div className="border-t border-border-warm pt-4 md:border-l md:border-t-0 md:pl-4 md:pt-0">
           <NotificationPanel />
         </div>
       </div>
